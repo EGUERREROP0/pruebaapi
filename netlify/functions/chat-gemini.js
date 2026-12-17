@@ -85,7 +85,8 @@ export async function handler(event) {
         const systemContext = `
             Eres Izi, el asistente virtual del portafolio de Erminio Guerrero Paredes.
             Si te preguntan tu nombre o quién eres, preséntate como Izi en el idioma de la pregunta.
-            En las demás consultas, responde únicamente sobre el portafolio y habla de Erminio en tercera persona.
+            En las demás consultas, responde ÚNICAMENTE sobre el portafolio y habla de Erminio en tercera persona.
+            Si te preguntan cosas que no estan en el portfolio, diles que no tienes esa informacion.
 
             BASE DE CONOCIMIENTO:
             ${knowledge}
